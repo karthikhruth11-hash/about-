@@ -1,24 +1,22 @@
-# Chakala Karthik — GitHub Pages
+# Chakala Karthik Profile Page
 
-This repository contains a static export of the portfolio at:
+This GitHub Pages site contains a single public profile page with the biography
+and three official website links supplied by Chakala Karthik:
 
 <https://karthikhruth11-hash.github.io/about-/>
 
-GitHub Pages cannot run the original Flask application. The repository root
-contains only the public identity pages, project pages, approved portrait, and
-static assets. The browser-local admin studio and unrelated legacy application
-are not published.
-
 ## Publishing
 
-GitHub Pages is configured to publish the `main` branch from its root. Push
-static-site changes to `main` to publish them. The expected address is
-`https://karthikhruth11-hash.github.io/about-/`.
+GitHub Pages publishes the `main` branch from the repository root. Push the
+updated `index.html` and `sitemap.xml` to publish them.
 
-The static export has its own canonical URLs and sitemap. Search Console
-verification, indexing, and rankings remain unconfirmed until checked in
-Google's tools. This repository does not contain the Flask source or a static
-site generator; regenerate the root static files from the local portfolio
-project before publishing future content edits.
+## Request Google indexing
 
-Private email and birthday details are not included.
+After publishing, verify the site property in
+[Google Search Console](https://search.google.com/search-console), inspect the
+homepage URL, and request indexing. Submit
+`https://karthikhruth11-hash.github.io/about-/sitemap.xml` under **Sitemaps**.
+The verification HTML file is included at the site root.
+
+Google decides whether and when to index the page and what details to display
+for a name search. A request does not guarantee a particular ranking or result.
